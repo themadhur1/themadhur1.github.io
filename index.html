@@ -3,11 +3,9 @@
   <head>
     <title>Madhur Chaturvedi | Backend Engineer</title>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="description" content="Madhur Chaturvedi is a Backend Engineer at TCS specializing in Java, Adobe Experience Manager, Spring Boot, and REST API development.">
     
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
     <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
     <link rel="stylesheet" href="css/animate.css">
     
@@ -22,6 +20,7 @@
     <link rel="stylesheet" href="css/flaticon.css">
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ios-theme.css">
 
 
 
@@ -116,6 +115,7 @@
 
   </head>
   <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 	  
 	  
     <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
@@ -132,9 +132,22 @@
 	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
 	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
 	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	          <li class="nav-item"><a href="#play-section" class="nav-link"><span>Play</span></a></li>
 	        </ul>
 	      </div>
+	      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark appearance" aria-pressed="false">
+	        <span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>
+	        <span class="theme-toggle-label">Dark</span>
+	      </button>
 	    </div>
+	  </nav>
+	  <nav class="mobile-dock" aria-label="Mobile section navigation">
+	    <a href="#home-section" class="active" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.8 12 3l9 7.8v9.1a1.1 1.1 0 0 1-1.1 1.1H4.1A1.1 1.1 0 0 1 3 19.9z"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a>
+	    <a href="#about-section"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>About</span></a>
+	    <a href="#resume-section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span>Resume</span></a>
+	    <a href="#project-section"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Projects</span></a>
+	    <a href="#contact-section"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Contact</span></a>
+	    <a href="#play-section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Play</span></a>
 	  </nav>
 	  <section id="home-section" class="hero">
 		  <div class="home-slider  owl-carousel">
@@ -142,7 +155,7 @@
 	      	<div class="overlay"></div>
 	         <div class="container">
 	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/new123.png);">
+                <div class="one-third js-fullheight order-md-last img" style="background-image:url(images/madhur-headshot.jpg);">
 	          	 <div class="overlay"></div>
 	          	</div>
 		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
@@ -188,7 +201,7 @@
 
 						<br>
 						<br>
-			            <h2>Backend Engineer | Java &amp; AEM</h2>
+			            <h2>Java / AEM / Spring Boot</h2>
 						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
 						<!-- <br> -->
 			            <p><a href="https://www.linkedin.com/in/madhur-chaturvedi-02b890232" class="btn btn-primary py-3 px-4">LinkedIn</a> 
@@ -214,7 +227,7 @@
 								<div class="row">
 									<div class="col-sm-6 col-md-5">
 									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
+										<img src="images/madhur-headshot.jpg" class="img-fluid rounded b-shadow-a" alt="Madhur Chaturvedi in front of a historic building" loading="lazy" decoding="async">
 									  </div>
 									</div>
 									<!-- Details next to profile image -->
@@ -282,6 +295,7 @@
           	<h1 class="big big-2">Resume</h1>
             <h2 class="mb-4">Resume</h2>
             <p>Backend Engineer at Tata Consultancy Services, developing Java and Adobe Experience Manager solutions. Experienced with Spring Boot, REST APIs, OSGi services, Sling Models, and content-driven backend components.</p>
+            <p><a href="files/Madhur_Chaturvedi_Resume.pdf" class="btn btn-primary py-3 px-4" download="Madhur_Chaturvedi_Resume.pdf">Download Resume (PDF)</a></p>
           </div>
         </div>
 
@@ -294,7 +308,7 @@
 		<div class="row">
             <div class="col-md-12">
                 <div class="resume-wrap ftco-animate">
-                    <span class="date">Mar 2026 – Present</span>
+                    <span class="date">Mar 2026 - Present</span>
                     <h2>Backend Engineer</h2>
                     <span class="position">Tata Consultancy Services (TCS)</span>
                     <ul class="mt-4">
@@ -315,18 +329,18 @@
 		</div>
 		<br>
 		
-			<div class="row">
-            <div class="col-md-6"><div class="resume-wrap ftco-animate">
-                <span class="date">2021–2025</span><h2>Bachelor of Technology, Information Technology</h2>
-                <span class="position">Institute of Technology and Management, Gwalior</span><p class="mt-4">CGPA: 7.97</p>
+			<div class="row education-grid">
+            <div class="col-md-6 d-flex"><div class="resume-wrap education-card" role="button" tabindex="0" aria-pressed="false" aria-label="Highlight Bachelor of Technology in Information Technology">
+                <span class="date">2021-2025</span><h2>Bachelor of Technology, Information Technology</h2>
+                <span class="position">Institute of Technology and Management, Gwalior</span><p class="mt-4">CGPA: 7.97</p><span class="education-hint">Select to highlight</span>
             </div></div>
-            <div class="col-md-6"><div class="resume-wrap ftco-animate">
+            <div class="col-md-6 d-flex"><div class="resume-wrap education-card" role="button" tabindex="0" aria-pressed="false" aria-label="Highlight Class XII education">
                 <span class="date">2020</span><h2>Class XII (PCM)</h2>
-                <span class="position">Pt. Ram Sahay Sharma Inter College, Jhansi</span><p class="mt-4">UP Board · 74%</p>
+                <span class="position">Pt. Ram Sahay Sharma Inter College, Jhansi</span><p class="mt-4">UP Board - 74%</p><span class="education-hint">Select to highlight</span>
             </div></div>
-            <div class="col-md-6"><div class="resume-wrap ftco-animate">
+            <div class="col-md-6 d-flex"><div class="resume-wrap education-card" role="button" tabindex="0" aria-pressed="false" aria-label="Highlight Class X education">
                 <span class="date">2018</span><h2>Class X</h2>
-                <span class="position">Modern Public School, Jhansi</span><p class="mt-4">CBSE · 74.4%</p>
+                <span class="position">Modern Public School, Jhansi</span><p class="mt-4">CBSE - 74.4%</p><span class="education-hint">Select to highlight</span>
             </div></div>
         </div>
 
@@ -348,17 +362,17 @@
         </div></div>
         <div class="row d-flex">
           <div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end">
-            <div class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');" aria-hidden="true"></div>
+            <div class="block-20 project-visual project-visual-journal" aria-hidden="true"><span>Spring Boot <b>+</b> MongoDB</span><small>JOURNAL API</small></div>
             <div class="text mt-3 float-right d-block"><h3 class="heading">Journal Application</h3>
               <p>A RESTful journal app built with Spring Boot and MongoDB, with authentication, role-based access control, encrypted passwords, and CRUD operations.</p></div>
           </div></div>
           <div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end">
-            <a href="https://github.com/the-madhur/Smart-Contact-Manager" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');" aria-label="Smart Contact Manager repository"></a>
+            <a href="https://github.com/the-madhur/Smart-Contact-Manager" class="block-20 project-visual project-visual-contacts" aria-label="Smart Contact Manager repository"><span>Java <b>+</b> Contacts</span><small>CONTACT MANAGER</small></a>
             <div class="text mt-3 float-right d-block"><h3 class="heading"><a href="https://github.com/the-madhur/Smart-Contact-Manager">Smart Contact Manager</a></h3>
               <p>A Java contact manager for adding, editing, searching, and deleting records, with modular object-oriented design and exception handling.</p></div>
           </div></div>
           <div class="col-md-4 d-flex ftco-animate"><div class="blog-entry justify-content-end">
-            <a href="https://github.com/the-madhur/StudentManagementSystem" class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');" aria-label="Student Management System repository"></a>
+            <a href="https://github.com/the-madhur/StudentManagementSystem" class="block-20 project-visual project-visual-students" aria-label="Student Management System repository"><span>Java <b>+</b> MySQL</span><small>STUDENT RECORDS</small></a>
             <div class="text mt-3 float-right d-block"><h3 class="heading"><a href="https://github.com/the-madhur/StudentManagementSystem">Student Management System</a></h3>
               <p>A Java and MySQL application to add, update, delete, and search student records while keeping data consistent.</p></div>
           </div></div>
@@ -481,14 +495,79 @@
 
  
 	
+    <section class="ftco-section play-section" id="play-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-8 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Play</h1>
+            <h2 class="mb-4">Take a break</h2>
+            <p>Three quick games, right here on the page.</p>
+          </div>
+        </div>
+        <div class="row play-grid">
+          <div class="col-lg-4 col-md-6 d-flex ftco-animate">
+            <article class="play-card" data-game="tic-tac-toe">
+              <div class="play-card-heading"><span class="game-number">01</span><span class="game-category">STRATEGY</span></div>
+              <h3>Tic-Tac-Toe</h3>
+              <p class="game-description">Take turns and get three in a row.</p>
+              <p class="game-status" id="ttt-status" aria-live="polite">X goes first.</p>
+              <div class="ttt-board" role="group" aria-label="Tic-Tac-Toe board">
+                <button class="ttt-cell" type="button" data-cell="0" aria-label="Cell 1, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="1" aria-label="Cell 2, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="2" aria-label="Cell 3, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="3" aria-label="Cell 4, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="4" aria-label="Cell 5, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="5" aria-label="Cell 6, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="6" aria-label="Cell 7, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="7" aria-label="Cell 8, empty"></button>
+                <button class="ttt-cell" type="button" data-cell="8" aria-label="Cell 9, empty"></button>
+              </div>
+              <button class="game-reset" id="ttt-reset" type="button">New round</button>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6 d-flex ftco-animate">
+            <article class="play-card" data-game="memory-match">
+              <div class="play-card-heading"><span class="game-number">02</span><span class="game-category">MEMORY</span></div>
+              <h3>Memory Match</h3>
+              <p class="game-description">Find the matching pairs from the tech stack.</p>
+              <p class="game-status" id="memory-status" aria-live="polite">Find all 6 pairs.</p>
+              <div class="memory-board" id="memory-board" role="group" aria-label="Memory Match cards">
+                <button class="memory-card" type="button" aria-label="Hidden card 1">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 2">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 3">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 4">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 5">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 6">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 7">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 8">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 9">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 10">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 11">?</button>
+                <button class="memory-card" type="button" aria-label="Hidden card 12">?</button>
+              </div>
+              <button class="game-reset" id="memory-reset" type="button">Shuffle cards</button>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6 d-flex ftco-animate">
+            <article class="play-card" data-game="reaction-time">
+              <div class="play-card-heading"><span class="game-number">03</span><span class="game-category">SPEED</span></div>
+              <h3>Reaction Time</h3>
+              <p class="game-description">Wait for the signal, then tap as fast as you can.</p>
+              <p class="game-status" id="reaction-status" aria-live="polite">Press start when you are ready.</p>
+              <button class="reaction-target" id="reaction-target" type="button" disabled>Ready?</button>
+              <button class="game-reset" id="reaction-start" type="button">Start test</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer class="ftco-footer ftco-section">
 		<div class="container">
 		  <div class="row">
 			<div class="col-md-12 text-center">
   
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>, customized by Madhur Chaturvedi
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			  <p><a href="credits.html" aria-label="Copyright and site credits" title="Site credits and license">Copyright &copy; 2026</a></p>
 			</div>
 		  </div>
 		</div>
@@ -496,7 +575,7 @@
 
 
   <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#4778F5"/></svg></div>
 
 
   <script src="js/jquery.min.js"></script>
@@ -513,6 +592,9 @@
   <script src="js/scrollax.min.js"></script>
   
   <script src="js/main.js"></script>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><span class="arrow-up" aria-hidden="true"></span></button>
+  <script src="js/ios-interactions.js"></script>
+  <script src="js/portfolio-games.js"></script>
     
   </body>
 </html>
