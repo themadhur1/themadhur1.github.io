@@ -5,6 +5,37 @@
   const progress = document.getElementById("scroll-progress");
   const backToTop = document.getElementById("back-to-top");
 
+  const typingAnimationElement = document.getElementById("typing-animation");
+  if (typingAnimationElement) {
+    const typingTexts = ["Backend Engineer", "Java Developer", "AEM Developer"];
+    let typingTextIndex = 0;
+
+    function playTypingAnimation() {
+      const text = typingTexts[typingTextIndex];
+      let characterIndex = 0;
+      typingAnimationElement.textContent = "";
+
+      function typeNextCharacter() {
+        typingAnimationElement.textContent = text.slice(0, characterIndex + 1);
+        characterIndex += 1;
+
+        if (characterIndex < text.length) {
+          window.setTimeout(typeNextCharacter, 200);
+          return;
+        }
+
+        window.setTimeout(function () {
+          typingTextIndex = (typingTextIndex + 1) % typingTexts.length;
+          playTypingAnimation();
+        }, 900);
+      }
+
+      typeNextCharacter();
+    }
+
+    playTypingAnimation();
+  }
+
   function setTheme(theme, persist) {
     const isDark = theme === "dark";
     body.dataset.theme = isDark ? "dark" : "light";
